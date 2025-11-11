@@ -1,0 +1,40 @@
+/* src/App.css */
+
+/* App container */
+.App {
+  @apply text-center min-h-screen flex flex-col items-center justify-center bg-slate-900 text-white;
+}
+
+/* Logo (spinning animation) */
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+  animation: App-logo-spin infinite 20s linear;
+}
+
+/* Header area */
+.App-header {
+  @apply flex flex-col items-center justify-center text-lg;
+  background-color: #282c34;
+  min-height: 100vh;
+}
+
+/* Link styling */
+.App-link {
+  color: #61dafb;
+  transition: color 0.3s ease;
+}
+
+.App-link:hover {
+  color: #aee4ff;
+}
+
+/* Keyframes */
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
